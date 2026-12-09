@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>45 Printable Pink Christmas Gift Tags | L.C.K Productions</title>
+    <style>
+        /* --- GLOBAL STYLES --- */
+        :root {
+            --primary-pink: #f4a6b8;
+            --deep-pink: #d15c7a;
+            --dark-red: #8b1e2e;
+            --gold: #c9a84c;
+            --off-white: #fdf6f7;
+            --text-dark: #2d1b1f;
+            --text-light: #6b4a52;
+            --icon-red: #c0392b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--off-white);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: Georgia, 'Times New Roman', serif;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: linear-gradient(135deg, var(--deep-pink), var(--dark-red));
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, #fff0f3 0%, var(--off-white) 100%);
+            gap: 40px;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+            max-width: 550px;
+        }
+
+        .hero-text .badge {
+            display: inline-block;
+            background-color: var(--gold);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text h1 {
+            font-size: 2.8rem;
+            color: var(--dark-red);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .hero-text p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 25px;
+        }
+
+        .hero-text .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--dark-red);
+            margin-bottom: 20px;
+        }
+
+        .hero-text .price span {
+            font-size: 0.9rem;
+            font-weight: normal;
+            color: var(--text-light);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--dark-red);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 4px 15px rgba(139, 30, 46, 0.3);
+        }
+
+        .cta-button:hover {
+            background-color: var(--deep-pink);
+            transform: translateY(-2px);
+        }
+
+        .hero-image {
+            flex: 1;
+            min-width: 300px;
+            max-width: 450px;
+            text-align: center;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        /* --- FEATURES SECTION --- */
+        .features {
+            padding: 60px 20px;
+            background-color: white;
+            text-align: center;
+        }
+
+        .features h2 {
+            font-size: 2.2rem;
+            color: var(--dark-red);
+            margin-bottom: 10px;
+        }
+
+        .features .subtitle {
+            color: var(--text-light);
+            margin-bottom: 40px;
+            font-size: 1.1rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .feature-card {
+            background: var(--off-white);
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid var(--primary-pink);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            color: var(--dark-red);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* --- SVG ICON STYLES --- */
+        .icon-svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--icon-red);
+            flex-shrink: 0;
+        }
+
+        .icon-svg-large {
+            width: 40px;
+            height: 40px;
+            fill: var(--icon-red);
+            margin-bottom: 10px;
+        }
+
+        /* --- DESCRIPTION SECTION --- */
+        .description {
+            padding: 60px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .description h2 {
+            font-size: 2rem;
+            color: var(--dark-red);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .description p {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            font-size: 1.05rem;
+        }
+
+        .description ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        .description ul li {
+            padding: 8px 0 8px 30px;
+            position: relative;
+            color: var(--text-light);
+            font-size: 1.05rem;
+        }
+
+        .description ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 12px;
+            width: 16px;
+            height: 16px;
+            background-image: url("https://images.unsplash.com/photo-1795564021856-840ed3134f39?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+
+        /* --- HOW IT WORKS --- */
+        .how-it-works {
+            padding: 60px 20px;
+            background-color: #fff0f3;
+            text-align: center;
+        }
+
+        .how-it-works h2 {
+            font-size: 2rem;
+            color: var(--dark-red);
+            margin-bottom: 40px;
+        }
+
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .step {
+            flex: 1;
+            min-width: 180px;
+            max-width: 220px;
+        }
+
+        .step .icon {
+            margin-bottom: 10px;
+        }
+
+        .step h3 {
+            color: var(--dark-red);
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+
+        .step p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* --- CTA BOTTOM --- */
+        .cta-bottom {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, var(--deep-pink), var(--dark-red));
+            color: white;
+        }
+
+        .cta-bottom h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .cta-bottom p {
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .cta-bottom .cta-button {
+            background-color: white;
+            color: var(--dark-red);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .cta-bottom .cta-button:hover {
+            background-color: var(--off-white);
+            transform: translateY(-2px);
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: var(--primary-pink);
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+            .hero-text .price {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        JESUS CHRIST is the LORD
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <span class="badge">Digital Download</span>
+            <h1>45 Printable Pink Christmas Gift Tags</h1>
+            <p>Add a touch of handmade charm to your holiday gifting with this massive bundle of unique, faith-inspired gift tags in a beautiful pink &amp; red palette.</p>
+            <div class="price">
+                $7 <span> </span>
+            </div>
+            <a href="https://lckproductions.gumroad.com/l/weqcpb" class="cta-button" target="_blank">Buy Now on Gumroad</a>
+        </div>
+        <div class="hero-image">
+            <!-- 👇 PASTE YOUR HERO IMAGE LINK HERE 👇 -->
+            <img src="https://images.unsplash.com/photo-1480717846107-87837abec1e9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="45 Printable Pink Christmas Gift Tags">
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <h2>Why You'll Love These Tags</h2>
+        <p class="subtitle">Everything you need for a beautiful, stress-free holiday season.</p>
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    45 Unique Designs in One Bundle
+                </h3>
+                <p>From classic wreaths and snowflakes to cute reindeer, Santa hats, and presents — there's a tag for every gift under the tree.</p>
+            </div>
+            <div class="feature-card">
+                <h3>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    Beautiful Pink &amp; Red Palette
+                </h3>
+                <p>A fresh, modern alternative to traditional green-and-red holiday tags. Perfect for a "Pinkmas" aesthetic.</p>
+            </div>
+            <div class="feature-card">
+                <h3>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    Instant Digital Download
+                </h3>
+                <p>No shipping, no waiting. Download immediately after purchase and print as many as you need.</p>
+            </div>
+            <div class="feature-card">
+                <h3>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    Print-Ready PDF (300 DPI)
+                </h3>
+                <p>High-resolution file formatted for 8.5" x 11" paper — 9 tags per page. Prints beautifully on standard cardstock.</p>
+            </div>
+            <div class="feature-card">
+                <h3>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    Easy to Use
+                </h3>
+                <p>Print → cut along the dotted lines → punch the pre-marked hole → tie with ribbon or twine. Done in minutes.</p>
+            </div>
+            <div class="feature-card">
+                <h3>
+                    <svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                    Faith-Inspired Design
+                </h3>
+                <p>Each page features a "JESUS CHRIST is the LORD" header — perfect for keeping Christ in Christmas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESCRIPTION SECTION -->
+    <section class="description">
+        <h2>Product Description</h2>
+        <p>Add a touch of handmade charm to your holiday gifting with this massive bundle of <strong>45 unique printable Christmas gift tags!</strong></p>
+        <p>Designed with a beautiful, festive pink and red color palette, these tags are perfect for those who want to stray from the traditional green and red while still keeping the holiday spirit bright. Whether you are wrapping gifts for family, friends, or coworkers, or adding the final touch to your Christmas party favors, these tags are the perfect solution.</p>
+
+        <h3 style="color: var(--dark-red); margin-top: 30px; margin-bottom: 10px;">What's Included:</h3>
+        <ul>
+            <li><strong>45 Unique Designs:</strong> Classic wreaths, whimsical reindeer, festive stockings, and elegant minimalist branches.</li>
+            <li><strong>Format:</strong> High-resolution PDF files (8.5" x 11" sheets) with 9 tags per page.</li>
+            <li><strong>Style:</strong> "Merry Christmas" script lettering with a "To:" fill-in line.</li>
+            <li><strong>Header:</strong> A beautiful "JESUS CHRIST is the LORD" banner on each page.</li>
+        </ul>
+
+        <p style="margin-top: 20px;"><strong>Please Note:</strong> This is a digital product. No physical items will be shipped. Colors may vary slightly depending on your printer settings and monitor. This item is for personal use only.</p>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="icon">
+                    <svg class="icon-svg-large" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/></svg>
+                </div>
+                <h3>1. Purchase</h3>
+                <p>Download the files instantly after checkout.</p>
+            </div>
+            <div class="step">
+                <div class="icon">
+                    <svg class="icon-svg-large" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/></svg>
+                </div>
+                <h3>2. Print</h3>
+                <p>Print at home on cardstock or at a local print shop.</p>
+            </div>
+            <div class="step">
+                <div class="icon">
+                    <svg class="icon-svg-large" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3z"/></svg>
+                </div>
+                <h3>3. Cut</h3>
+                <p>Use scissors or a paper trimmer along the dotted lines.</p>
+            </div>
+            <div class="step">
+                <div class="icon">
+                    <svg class="icon-svg-large" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 6h-2.18c.11-.31.18-.65.18-1 0-1.66-1.34-3-3-3-1.05 0-1.96.54-2.5 1.35l-.5.67-.5-.68C10.96 2.54 10.05 2 9 2 7.34 2 6 3.34 6 5c0 .35.07.69.18 1H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-5-2c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zM9 4c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm11 15H4v-2h16v2zm0-5H4V8h5.08L7 10.83 8.62 12 11 8.76l1-1.36 1 1.36L15.38 12 17 10.83 14.92 8H20v6z"/></svg>
+                </div>
+                <h3>4. Attach</h3>
+                <p>Punch a hole and tie to your gift with ribbon or twine.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BOTTOM -->
+    <section class="cta-bottom">
+        <h2>Ready to Make Your Gifts Extra Special?</h2>
+        <p>Spread the joy and keep Christ in Christmas with these adorable pink gift tags.</p>
+        <a href="https://lckproductions.gumroad.com/l/weqcpb" class="cta-button" target="_blank">Get Your Bundle Now</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 L.C.K Productions. All rights reserved. | <a href="https://lckproductions.gumroad.com" target="_blank">Visit our Gumroad Store</a></p>
+    </footer>
+
+</body>
+</html>
